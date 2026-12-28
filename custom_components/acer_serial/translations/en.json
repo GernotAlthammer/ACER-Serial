@@ -1,0 +1,50 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "model": "Projector model",
+          "port": "Serial port",
+          "poll_state": "Poll lamp state (experimental)"
+        }
+      },
+      "reconfigure": {
+        "data": {
+          "model": "Projector model",
+          "port": "Serial port",
+          "poll_state": "Poll lamp state (experimental)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot open serial port"
+    },
+    "abort": {
+      "already_configured": "Port is already configured",
+      "reconfigure_successful": "Reconfigured"
+    }
+  },
+  "entity": {
+    "switch": {
+      "power": {
+        "name": "Power"
+      }
+    }
+  },
+  "services": {
+    "send_command": {
+      "name": "Send command",
+      "description": "Sends a command from the model definition.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Projector",
+          "description": "Target projector"
+        },
+        "command": {
+          "name": "Command",
+          "description": "Command id from the model file"
+        }
+      }
+    }
+  }
+}

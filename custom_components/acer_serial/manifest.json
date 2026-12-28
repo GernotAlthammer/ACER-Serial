@@ -1,0 +1,13 @@
+{
+  "domain": "acer_serial",
+  "name": "ACER-Serial",
+  "codeowners": ["@GernotAlthammer"],
+  "config_flow": true,
+  "dependencies": ["usb"],
+  "documentation": "https://github.com/GernotAlthammer/ACER-Serial",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/GernotAlthammer/ACER-Serial/issues",
+  "requirements": ["serialx>=1.0.0"],
+  "version": "0.1.0"
+}

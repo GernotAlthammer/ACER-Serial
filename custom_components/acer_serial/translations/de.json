@@ -1,0 +1,50 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "model": "Projektormodell",
+          "port": "Serielle Schnittstelle",
+          "poll_state": "Lampenstatus abfragen (experimentell)"
+        }
+      },
+      "reconfigure": {
+        "data": {
+          "model": "Projektormodell",
+          "port": "Serielle Schnittstelle",
+          "poll_state": "Lampenstatus abfragen (experimentell)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Schnittstelle kann nicht geöffnet werden"
+    },
+    "abort": {
+      "already_configured": "Schnittstelle ist bereits eingerichtet",
+      "reconfigure_successful": "Neu konfiguriert"
+    }
+  },
+  "entity": {
+    "switch": {
+      "power": {
+        "name": "Ein/Aus"
+      }
+    }
+  },
+  "services": {
+    "send_command": {
+      "name": "Befehl senden",
+      "description": "Sendet einen Befehl aus der Modelldefinition.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Projektor",
+          "description": "Ziel-Projektor"
+        },
+        "command": {
+          "name": "Befehl",
+          "description": "Befehls-ID aus der Modelldatei"
+        }
+      }
+    }
+  }
+}

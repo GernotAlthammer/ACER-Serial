@@ -1,0 +1,12 @@
+send_command:
+  fields:
+    config_entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: acer_serial
+    command:
+      required: true
+      example: source_analog_rgb_for_d_sub
+      selector:
+        text:
