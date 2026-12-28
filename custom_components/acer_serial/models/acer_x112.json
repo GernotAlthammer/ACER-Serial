@@ -59,7 +59,7 @@
     },
     "enter": {
       "name": "Enter",
-      "code": "* 0 IR 015\r"
+      "code": "* 0 IR 013\r"
     },
     "re_sync": {
       "name": "Re-Sync",
