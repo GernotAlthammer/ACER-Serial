@@ -1,6 +1,6 @@
 # ACER-Serial
 
-Home-Assistant-Integration zur Steuerung von Projektoren über RS232. Enthalten: **Acer X1261** (36 Befehle).
+Home-Assistant-Integration zur Steuerung von Projektoren über RS232. Enthalten: **Acer Beamer Serial Code Gruppen A bis K** (160 Modelle).
 
 ## Funktionen
 - Einrichtung über die Oberfläche (Modell, serielle Schnittstelle)
