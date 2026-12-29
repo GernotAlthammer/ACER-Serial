@@ -1,0 +1,169 @@
+{
+  "manufacturer": "Acer",
+  "name": "EV-V12W",
+  "serial": {
+    "baudrate": 9600,
+    "bytesize": 8,
+    "parity": "N",
+    "stopbits": 1
+  },
+  "power": {
+    "on": "power_on",
+    "off": "power_off"
+  },
+  "state_query": {
+    "code": "* 0 Lamp ?\r",
+    "on": "Lamp 1",
+    "off": "Lamp 0"
+  },
+  "commands": {
+    "power_on": {
+      "name": "Power On",
+      "code": "* 0 IR 001\r"
+    },
+    "power_off": {
+      "name": "Power Off",
+      "code": "* 0 IR 002\r"
+    },
+    "keystone": {
+      "name": "Keystone",
+      "code": "* 0 IR 004\r"
+    },
+    "mute": {
+      "name": "Mute",
+      "code": "* 0 IR 006\r"
+    },
+    "freeze": {
+      "name": "Freeze",
+      "code": "* 0 IR 007\r"
+    },
+    "menu": {
+      "name": "Menu",
+      "code": "* 0 IR 008\r"
+    },
+    "up": {
+      "name": "Up",
+      "code": "* 0 IR 009\r"
+    },
+    "down": {
+      "name": "Down",
+      "code": "* 0 IR 010\r"
+    },
+    "right": {
+      "name": "Right",
+      "code": "* 0 IR 011\r"
+    },
+    "left": {
+      "name": "Left",
+      "code": "* 0 IR 012\r"
+    },
+    "re_sync": {
+      "name": "Re-Sync",
+      "code": "* 0 IR 014\r"
+    },
+    "source_analog_rgb_for_d_sub": {
+      "name": "Source Analog RGB for D-sub",
+      "code": "* 0 IR 015\r"
+    },
+    "source_pbpr_for_d_sub": {
+      "name": "Source PbPr for D-sub",
+      "code": "* 0 IR 017\r"
+    },
+    "source_s_video": {
+      "name": "Source S-Video",
+      "code": "* 0 IR 018\r"
+    },
+    "source_composite_video": {
+      "name": "Source Composite Video",
+      "code": "* 0 IR 019\r"
+    },
+    "aspect_ratio_16_9": {
+      "name": "Aspect ratio 16:9",
+      "code": "* 0 IR 021\r"
+    },
+    "aspect_ratio_4_3": {
+      "name": "Aspect ratio 4:3",
+      "code": "* 0 IR 022\r"
+    },
+    "volume_plus": {
+      "name": "Volume Up",
+      "code": "* 0 IR 023\r"
+    },
+    "volume_minus": {
+      "name": "Volume Down",
+      "code": "* 0 IR 024\r"
+    },
+    "brightness": {
+      "name": "Brightness",
+      "code": "* 0 IR 025\r"
+    },
+    "contrast": {
+      "name": "Contrast",
+      "code": "* 0 IR 026\r"
+    },
+    "color_temperature": {
+      "name": "Color Temperature",
+      "code": "* 0 IR 027\r"
+    },
+    "hide": {
+      "name": "Hide",
+      "code": "* 0 IR 030\r"
+    },
+    "source": {
+      "name": "Source",
+      "code": "* 0 IR 031\r"
+    },
+    "video_color_saturation_adjustment": {
+      "name": "Video: Color saturation adjustment",
+      "code": "* 0 IR 032\r"
+    },
+    "video_hue_adjustment": {
+      "name": "Video: Hue adjustment",
+      "code": "* 0 IR 033\r"
+    },
+    "video_sharpness_adjustment": {
+      "name": "Video: Sharpness adjustment",
+      "code": "* 0 IR 034\r"
+    },
+    "query_model_name": {
+      "name": "Query Model name",
+      "code": "* 0 IR 035\r"
+    },
+    "query_native_display_resolution": {
+      "name": "Query Native display resolution",
+      "code": "* 0 IR 036\r"
+    },
+    "query_company_name": {
+      "name": "Query company name",
+      "code": "* 0 IR 037\r"
+    },
+    "keystone_up": {
+      "name": "Keystone Up",
+      "code": "* 0 IR 042\r"
+    },
+    "keystone_down": {
+      "name": "Keystone Down",
+      "code": "* 0 IR 043\r"
+    },
+    "zoom": {
+      "name": "Zoom",
+      "code": "* 0 IR 046\r"
+    },
+    "e_key": {
+      "name": "e-Key",
+      "code": "* 0 IR 047\r"
+    },
+    "language": {
+      "name": "Language",
+      "code": "* 0 IR 049\r"
+    },
+    "eco_mode": {
+      "name": "ECO mode",
+      "code": "* 0 IR 051\r"
+    },
+    "query_eco_mode": {
+      "name": "Query ECO mode",
+      "code": "* 0 IR 052\r"
+    }
+  }
+}
