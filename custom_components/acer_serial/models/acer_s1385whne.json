@@ -1,0 +1,229 @@
+{
+  "manufacturer": "Acer",
+  "name": "S1385WHne",
+  "serial": {
+    "baudrate": 9600,
+    "bytesize": 8,
+    "parity": "N",
+    "stopbits": 1
+  },
+  "power": {
+    "on": "power_on",
+    "off": "power_off"
+  },
+  "state_query": {
+    "code": "* 0 Lamp ?\r",
+    "on": "Lamp 1",
+    "off": "Lamp 0"
+  },
+  "commands": {
+    "power_on_ok": {
+      "name": "Power On (OK)",
+      "code": "OKOKOKOKOK\r"
+    },
+    "power_on": {
+      "name": "Power On",
+      "code": "* 0 IR 001\r"
+    },
+    "power_off": {
+      "name": "Power Off",
+      "code": "* 0 IR 002\r"
+    },
+    "keystone": {
+      "name": "Keystone",
+      "code": "* 0 IR 004\r"
+    },
+    "mute": {
+      "name": "Mute",
+      "code": "* 0 IR 006\r"
+    },
+    "freeze": {
+      "name": "Freeze",
+      "code": "* 0 IR 007\r"
+    },
+    "menu": {
+      "name": "Menu",
+      "code": "* 0 IR 008\r"
+    },
+    "up": {
+      "name": "Up",
+      "code": "* 0 IR 009\r"
+    },
+    "down": {
+      "name": "Down",
+      "code": "* 0 IR 010\r"
+    },
+    "right": {
+      "name": "Right",
+      "code": "* 0 IR 011\r"
+    },
+    "left": {
+      "name": "Left",
+      "code": "* 0 IR 012\r"
+    },
+    "re_sync": {
+      "name": "Re-Sync",
+      "code": "* 0 IR 014\r"
+    },
+    "source_analog_rgb_for_d_sub": {
+      "name": "Source Analog RGB for D-sub",
+      "code": "* 0 IR 015\r"
+    },
+    "source_pbpr_for_d_sub": {
+      "name": "Source PbPr for D-sub",
+      "code": "* 0 IR 017\r"
+    },
+    "source_s_video": {
+      "name": "Source S-Video",
+      "code": "* 0 IR 018\r"
+    },
+    "source_composite_video": {
+      "name": "Source Composite Video",
+      "code": "* 0 IR 019\r"
+    },
+    "source_component_video": {
+      "name": "Source Component Video",
+      "code": "* 0 IR 020\r"
+    },
+    "aspect_ratio_16_9": {
+      "name": "Aspect ratio 16:9",
+      "code": "* 0 IR 021\r"
+    },
+    "aspect_ratio_4_3": {
+      "name": "Aspect ratio 4:3",
+      "code": "* 0 IR 022\r"
+    },
+    "volume_plus": {
+      "name": "Volume Up",
+      "code": "* 0 IR 023\r"
+    },
+    "volume_minus": {
+      "name": "Volume Down",
+      "code": "* 0 IR 024\r"
+    },
+    "brightness": {
+      "name": "Brightness",
+      "code": "* 0 IR 025\r"
+    },
+    "contrast": {
+      "name": "Contrast",
+      "code": "* 0 IR 026\r"
+    },
+    "color_temperature": {
+      "name": "Color Temperature",
+      "code": "* 0 IR 027\r"
+    },
+    "hide": {
+      "name": "Hide",
+      "code": "* 0 IR 030\r"
+    },
+    "source": {
+      "name": "Source",
+      "code": "* 0 IR 031\r"
+    },
+    "video_color_saturation_adjustment": {
+      "name": "Video: Color saturation adjustment",
+      "code": "* 0 IR 032\r"
+    },
+    "video_hue_adjustment": {
+      "name": "Video: Hue adjustment",
+      "code": "* 0 IR 033\r"
+    },
+    "video_sharpness_adjustment": {
+      "name": "Video: Sharpness adjustment",
+      "code": "* 0 IR 034\r"
+    },
+    "query_model_name": {
+      "name": "Query Model name",
+      "code": "* 0 IR 035\r"
+    },
+    "query_native_display_resolution": {
+      "name": "Query Native display resolution",
+      "code": "* 0 IR 036\r"
+    },
+    "query_company_name": {
+      "name": "Query company name",
+      "code": "* 0 IR 037\r"
+    },
+    "aspect_ratio_letter_box": {
+      "name": "Aspect Ratio Letter-Box",
+      "code": "* 0 IR 040\r"
+    },
+    "keystone_up": {
+      "name": "Keystone Up",
+      "code": "* 0 IR 042\r"
+    },
+    "keystone_down": {
+      "name": "Keystone Down",
+      "code": "* 0 IR 043\r"
+    },
+    "zoom": {
+      "name": "Zoom",
+      "code": "* 0 IR 046\r"
+    },
+    "e_key": {
+      "name": "e-Key",
+      "code": "* 0 IR 047\r"
+    },
+    "color_rgb": {
+      "name": "Color RGB",
+      "code": "* 0 IR 048\r"
+    },
+    "language": {
+      "name": "Language",
+      "code": "* 0 IR 049\r"
+    },
+    "source_hdmi": {
+      "name": "Source HDMI",
+      "code": "* 0 IR 050\r"
+    },
+    "3d_on": {
+      "name": "3D On",
+      "code": "* 0 IR 056\r"
+    },
+    "3d_off": {
+      "name": "3D Off",
+      "code": "* 0 IR 057\r"
+    },
+    "2d_to_3d_on": {
+      "name": "2D to 3D On",
+      "code": "* 0 IR 058\r"
+    },
+    "2d_to_3d_off": {
+      "name": "2D to 3D Off",
+      "code": "* 0 IR 059\r"
+    },
+    "3d_format_auto": {
+      "name": "3D format - Auto",
+      "code": "* 0 IR 060\r"
+    },
+    "3d_format_frame_packing": {
+      "name": "3D format - Frame Packing",
+      "code": "* 0 IR 061\r"
+    },
+    "3d_format_side_by_side": {
+      "name": "3D format - Side by Side",
+      "code": "* 0 IR 062\r"
+    },
+    "3d_format_side_by_side_full": {
+      "name": "3D format - Side by Side Full",
+      "code": "* 0 IR 063\r"
+    },
+    "3d_format_top_and_bottom": {
+      "name": "3D format - Top and Bottom",
+      "code": "* 0 IR 064\r"
+    },
+    "3d_format_l_r_invert": {
+      "name": "3D format - L/R Invert",
+      "code": "* 0 IR 065\r"
+    },
+    "query_Lamp": {
+      "name": "Query lamp hours",
+      "code": "* 0 IR 052\r"
+    },
+    "query_source_input_type": {
+      "name": "Query source input type",
+      "code": "* 0 Src ?\r"
+    }
+  }
+}
